@@ -1,12 +1,4 @@
-MITESH YADAV — GITHUB PROFILE README
-Upload the CONTENTS of this folder into:
-https://github.com/ymitesh760-star/ymitesh760-star
-
-Preserve all folders and paths:
-README.md
-assets/avatar.jpg
-cards/*.svg
-scripts/render_readme_cards.py
-.github/workflows/update.yml
-
-Back up the old README first. Upload all files, commit, then open Actions and run "Refresh profile artwork" once.
+ANIMATED VERSION — upload these updated files to your repository.
+Replace README.md and upload cards/hero.gif, cards/build.gif, cards/brand.gif,
+cards/learn.gif, and cards/contributions.gif. Keep assets/avatar.jpg.
+GIF animation is used because GitHub may sanitize CSS/SVG animation in SVG images.

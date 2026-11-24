@@ -1,0 +1,12 @@
+MITESH YADAV — GITHUB PROFILE README
+Upload the CONTENTS of this folder into:
+https://github.com/ymitesh760-star/ymitesh760-star
+
+Preserve all folders and paths:
+README.md
+assets/avatar.jpg
+cards/*.svg
+scripts/render_readme_cards.py
+.github/workflows/update.yml
+
+Back up the old README first. Upload all files, commit, then open Actions and run "Refresh profile artwork" once.

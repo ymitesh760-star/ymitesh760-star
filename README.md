@@ -1,101 +1,62 @@
-# Hey, I'm Mitesh Yadav 👋
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Mitesh Yadav</h1>
 
-\<h1 align="center">
-&#x20; Hey \<img src="[https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif](https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif)" height="30px" width="30px" /> I'm Mitesh Yadav
-\</h1>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-\<p align="center">
-&#x20; \<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" width="100%" alt="Developer Banner"/>
-\</p>
+## 📌 About Me
+- 💡 <em><em>## 📌 About Me
 
-## About Me
-
-- 👨‍💻 Computer Science Engineering student passionate about software development.
-- 🚀 Interested in building modern web applications and AI-powered solutions.
+- 👨‍💻 I'm a Computer Science Engineering student passionate about building innovative solutions through code.
+- 🚀 I enjoy developing modern web applications, exploring Artificial Intelligence, and turning creative ideas into real-world projects.
 - 💻 Currently exploring Full-Stack Development, Data Structures & Algorithms, and Machine Learning.
-- 🧠 Learning new technologies and improving my problem-solving skills.
-- 🎯 Aspiring Software Engineer focused on creating meaningful technology.
+- 🧠 Always curious to learn new technologies, solve challenging problems, and improve my development skills.
+- 🎯 My goal is to become a skilled Software Engineer and build technology that makes a difference.
 
-**"Learning every day, building with passion, and turning ideas into reality."**
+**"Learning every day, building with passion, and turning ideas into reality."**</em></em>
 
-## GitHub Profile
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <img src="https://www.gitskins.com/api/section/stats?username=ymitesh760-star&theme=github-dark&mode=dark" alt="ymitesh760-star's GitHub Stats" width="49%" /> -->
+  <img src="https://streak-stats.demolab.com/?user=ymitesh760-star&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ymitesh760-star's GitHub Streak"  />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/ymitesh760-star](https://github.com/ymitesh760-star)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-ymitesh760--star-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-ymitesh760--star-black?style=for-the-badge\&logo=github)"/>
-&#x20; \</a>
-\</p>
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=ymitesh760-star&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=ymitesh760-star&theme=github-dark&mode=dark" alt="Mitesh Yadav's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ymitesh760-star&theme=github-dark&mode=dark" alt="ymitesh760-star's Activity Graph" />
+</p>
 
-## GitHub Stats
+## 🛠️ Languages & Tools
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=ymitesh760-star&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ymitesh760-star\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=ymitesh760-star&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=ymitesh760-star\&theme=tokyonight\&hide_border=true)" height="165"/>
-\</p>
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ymitesh760-star&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ymitesh760-star\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-\</p>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-## GitHub Contribution Graph
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=ymitesh760-star&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ymitesh760-star\&theme=tokyo-night\&hide_border=true)" width="100%"/>
-\</p>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-## Languages & Technologies
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-### Programming Languages
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js](https://skillicons.dev/icons?i=python,java,cpp,js)"/>
-\</p>
+## 🔗 Connect with Me
+<p align="center"><a href="[https://www.linkedin.com/in/your-handle](https://www.linkedin.com/in/mitesh-yadav-b89192415?utm_source=share_via&utm_content=profile&utm_medium=member_android)" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Mitesh%20Yadav" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-### Frontend Development
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap)"/>
-\</p>
+<div align="center">
+  <!---->
+</div>
 
-### Backend Development
+<p align="center"><sub>Mitesh Yadav</sub></p>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)"/>
-\</p>
-
-### Databases & Backend Services
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,firebase](https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,firebase)"/>
-\</p>
-
-### Tools & Platforms
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,postman](https://skillicons.dev/icons?i=git,github,vscode,vercel,postman)"/>
-\</p>
-
-## Featured Projects
-
-- **DocuFlow** – Document Management System.
-- **VOX AI** – AI-powered task assistant.
-- **Pathfinding Visualizer** – Visualizes pathfinding algorithms.
-- **SMS Spam Filter** – Machine Learning-based SMS spam detection.
-
-Explore more projects on my GitHub profile.
-
-## Connect With Me
-
-\<p align="center">   \<a href="[https://github.com/ymitesh760-star](https://github.com/ymitesh760-star)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/mitesh-yadav-b89192415](https://www.linkedin.com/in/mitesh-yadav-b89192415)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:ymitesh760\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile!\</b>
-&#x20; \<br/>
-&#x20; Keep Learning. Keep Building. Keep Growing.
-\</p>
-
-\<p align="center">
-&#x20; \<sub>Made with passion by Mitesh Yadav\</sub>
-\</p>
+<p align="center"><sub>Mitesh Yadav · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>

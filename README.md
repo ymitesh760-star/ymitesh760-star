@@ -3,7 +3,15 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>## 📌 About Me
+
+- 👨‍💻 I'm a Computer Science Engineering student passionate about building innovative solutions through code.
+- 🚀 I enjoy developing modern web applications, exploring Artificial Intelligence, and turning creative ideas into real-world projects.
+- 💻 Currently exploring Full-Stack Development, Data Structures & Algorithms, and Machine Learning.
+- 🧠 Always curious to learn new technologies, solve challenging problems, and improve my development skills.
+- 🎯 My goal is to become a skilled Software Engineer and build technology that makes a difference.
+
+**"Learning every day, building with passion, and turning ideas into reality."**</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">

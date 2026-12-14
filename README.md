@@ -1,48 +1,28 @@
-<div align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ymitesh760-star"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=ymitesh760-star&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F233958516%3Fu%3D35bc85af06bc3c3b3722f5cf20301f0c59de85c6%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=ymitesh760-star&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F233958516%3Fu%3D35bc85af06bc3c3b3722f5cf20301f0c59de85c6%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Mitesh Yadav's projects" />
+</picture></a>
 
-<img src="cards/hero.gif" alt="Mitesh Yadav — animated developer profile" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=ymitesh760-star&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=ymitesh760-star&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-<a href="https://github.com/ymitesh760-star"><img src="https://img.shields.io/badge/GitHub-ymitesh760--star-171717?style=flat-square&logo=github" /></a>
-<a href="https://github.com/ymitesh760-star?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-5B8DEF?style=flat-square" /></a>
+<a href="https://github.com/ymitesh760-star">GitHub</a> · <a href="https://mitesh-s-portfolio-ebon.vercel.app/">Website</a>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=ymitesh760-star&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=ymitesh760-star&mode=dark&v=2026-11-11" width="100%" alt="About Mitesh Yadav: Open-source maintainer" />
+</picture>
 
----
+### Up close
 
-## A little about me
+<a href="https://pathfinding-visualizer-react-js-pro.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ymitesh760-star&i=0&r=pathfinding-visualizer-React.js-Project-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ymitesh760-star&i=0&r=pathfinding-visualizer-React.js-Project-&mode=dark&v=2026-11-11" width="49%" alt="pathfinding-visualizer-React.js-Project-: " /></picture></a> <a href="https://mitesh-s-portfolio-ebon.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ymitesh760-star&i=1&r=Mitesh-s-Portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ymitesh760-star&i=1&r=Mitesh-s-Portfolio&mode=dark&v=2026-11-11" width="49%" alt="Mitesh-s-Portfolio: " /></picture></a>
+<a href="https://djmiteshhh-75.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ymitesh760-star&i=2&r=DJMITESHHH_75&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ymitesh760-star&i=2&r=DJMITESHHH_75&mode=dark&v=2026-11-11" width="49%" alt="DJMITESHHH_75: " /></picture></a> <a href="https://www.stylenest.lifestyle/"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ymitesh760-star&i=3&r=StyleNest-Ecommerce&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ymitesh760-star&i=3&r=StyleNest-Ecommerce&mode=dark&v=2026-11-11" width="49%" alt="StyleNest-Ecommerce: " /></picture></a>
 
-I'm **Mitesh Yadav**, a B.Tech CSE student and frontend developer moving toward full-stack development. I enjoy building clean interfaces, smooth interactions, and practical web experiences.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=ymitesh760-star&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=ymitesh760-star&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-```js
-const mitesh = {
-  role: "Frontend Developer",
-  focus: ["React", "UI/UX", "Animations", "3D on the Web"],
-  learning: ["Node.js", "Java", "SQL / DBMS", "Cybersecurity"],
-  goal: "Full-stack Developer"
-};
-```
-
-## Three things I care about
-
-<div align="center">
-  <img src="cards/build.gif" width="32%" alt="Build"/>
-  <img src="cards/brand.gif" width="32%" alt="Brand"/>
-  <img src="cards/learn.gif" width="32%" alt="Learn"/>
-</div>
-
-## GitHub activity
-
-<div align="center">
-  <img src="cards/contributions.gif" width="100%" alt="Animated decorative contribution-style grid"/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=ymitesh760-star&show_icons=true&hide_border=true&bg_color=fffaf0&title_color=202020&text_color=555555&icon_color=5b8def" height="150" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ymitesh760-star&layout=compact&hide_border=true&bg_color=fffaf0&title_color=202020&text_color=555555" height="150" alt="Top languages"/>
-</div>
-
-## Featured work
-
-Explore my repositories: **[View all projects](https://github.com/ymitesh760-star?tab=repositories)**
-
----
-
-<div align="center"><sub>Designed with curiosity · Built one commit at a time</sub></div>
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ymitesh760-star">GitSkins</a></sub>

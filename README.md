@@ -1,68 +1,136 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Mitesh Yadav</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" alt="wave" /> I'm Mitesh H Yadav</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">
+  <a href="https://mitesh-s-portfolio-ebon.vercel.app/" target="_blank">
+    <img src="./portfolio-preview.gif" alt="Mitesh H Yadav — The Ink Portfolio" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <sub><i>Click the preview above to explore the live interactive portfolio ↗</i></sub>
+</p>
+
+<p align="center">
+  <b>B.Tech CSE Student · Full-Stack Builder · AI & LLM Researcher</b>
+</p>
+
+<p align="center">
+  <a href="https://mitesh-s-portfolio-ebon.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-The%20Ink%20Portfolio-1b2560?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/mitesh-yadav-b89192415" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ymitesh760@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+---
 
 ## 📌 About Me
-- 👨‍💻 I'm a Computer Science Engineering student passionate about building innovative solutions through code.
-- 🚀 I enjoy developing modern web applications, exploring Artificial Intelligence, and turning creative ideas into real-world projects.
-- 💻 Currently exploring Full-Stack Development, Data Structures & Algorithms, and Machine Learning.
-- 🧠 Always curious to learn new technologies, solve challenging problems, and improve my development skills.
-- 🎯 My goal is to become a skilled Software Engineer and build technology that makes a difference.
+- 👨‍💻 I'm a **Computer Science Engineering student** passionate about building practical, innovative software through code.
+- 🚀 I enjoy developing modern web applications, exploring **Artificial Intelligence & LLMs**, and turning creative ideas into real-world projects.
+- 💻 Currently diving deeper into **Full-Stack Development**, **Data Structures & Algorithms**, and **Machine Learning**.
+- 🧠 Always curious to learn new technologies, solve challenging problems, and refine every visual & functional detail.
+- 🎯 Goal: To become a skilled Software Engineer and build technology that makes a real difference.
 
-**"Learning every day, building with passion, and turning ideas into reality."**</em></em>
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <!-- <img src="https://www.gitskins.com/api/section/stats?username=ymitesh760-star&theme=github-dark&mode=dark" alt="ymitesh760-star's GitHub Stats" width="49%" /> -->
-  <img src="https://streak-stats.demolab.com/?user=ymitesh760-star&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ymitesh760-star's GitHub Streak"  />
+  <i>"Learning every day, building with passion, and turning ideas into reality."</i>
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=ymitesh760-star&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
+---
+
+## 🚀 Featured Work
+- **The Ink Portfolio** — Interactive dotted-notebook portfolio written live by a fountain pen. [Live Site ↗](https://mitesh-s-portfolio-ebon.vercel.app/)
+- **ALEX – Classroom Platform** — Online learning & classroom management system designed with an 8-entity ER architecture.
+- **LLM Hallucination Detection** — Research exploring claim extraction, evidence retrieval, and verification in LLM-generated text.
+- **E-Library Management System** — JavaScript-based digital library app for browsing, issuing, and tracking books.
+- **Adaptive Micro-Climate Hub** — Photorealistic architectural design concept created for the *Fund My Crazy* competition.
+- **IPC Sensor Aggregator** — Linux/macOS Inter-Process Communication case study for real-time sensor data aggregation.
+
+---
+
+## 📊 GitHub Stats & Activity
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=ymitesh760-star&theme=github-dark&mode=dark" alt="Mitesh Yadav's GitHub Trophies" />
+  <img src="https://streak-stats.demolab.com/?user=ymitesh760-star&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Mitesh's GitHub Streak" />
 </p>
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ymitesh760-star&theme=github-dark&mode=dark" alt="ymitesh760-star's Activity Graph" />
+  <img src="https://www.gitskins.com/api/section/stats?username=ymitesh760-star&theme=github-dark&mode=dark" alt="Mitesh's GitHub Stats" />
 </p>
+
+<p align="center">
+  <img height="260em" src="https://www.gitskins.com/api/section/heatmap?username=ymitesh760-star&theme=github-dark&mode=dark" alt="Mitesh's Activity Graph" />
+</p>
+
+---
 
 ## 🛠️ Languages & Tools
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-## 🔗 Connect with Me
-
+### Programming Languages
 <p align="center">
-  <a href="https://www.linkedin.com/in/mitesh-yadav-b89192415?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="46" height="46" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="46" height="46" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="46" height="46" />
+</p>
+
+### Frontend
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="46" height="46" />
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="46" height="46" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="46" height="46" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="46" height="46" />
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="46" height="46" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="46" height="46" />
+</p>
+
+### Backend
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="46" height="46" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="46" height="46" />
+</p>
+
+### Databases
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="46" height="46" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="46" height="46" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="46" height="46" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="46" height="46" />
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="46" height="46" />
+</p>
+
+### DevOps & Cloud
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="46" height="46" />
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="46" height="46" />
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="46" height="46" />
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="46" height="46" />
+  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="46" height="46" />
+  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="46" height="46" />
+</p>
+
+### Tools
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="46" height="46" />
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="46" height="46" />
+</p>
+
+---
+
+## 🔗 Connect with Me
+<p align="center">
+  <a href="https://mitesh-s-portfolio-ebon.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-1b2560?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ymitesh760@gmail.com&su=Connecting%20with%20Mitesh%20Yadav" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/>
+   
+  <a href="https://www.linkedin.com/in/mitesh-yadav-b89192415" target="_blank">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="38" height="38" />
+  </a>
+   
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ymitesh760@gmail.com&su=Connecting%20with%20Mitesh%20H%20Yadav" target="_blank">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="38" height="38" />
   </a>
 </p>
 
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Mitesh Yadav</sub></p>
-
-<p align="center"><sub>Mitesh Yadav · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>© Mitesh H Yadav</sub></p>

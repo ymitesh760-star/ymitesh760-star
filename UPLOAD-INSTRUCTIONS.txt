@@ -1,4 +1,0 @@
-ANIMATED VERSION — upload these updated files to your repository.
-Replace README.md and upload cards/hero.gif, cards/build.gif, cards/brand.gif,
-cards/learn.gif, and cards/contributions.gif. Keep assets/avatar.jpg.
-GIF animation is used because GitHub may sanitize CSS/SVG animation in SVG images.

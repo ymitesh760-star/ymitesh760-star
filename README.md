@@ -26,6 +26,14 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ymitesh760-star&label=Profile%20Views&color=1b2560&style=flat-square" alt="Profile Views" />
+   
+  <img src="https://img.shields.io/github/followers/ymitesh760-star?label=Followers&style=flat-square&color=1b2560" alt="GitHub Followers" />
+   
+  <img src="https://img.shields.io/github/stars/ymitesh760-star?label=Total%20Stars&style=flat-square&color=1b2560" alt="Total Stars" />
+</p>
+
 ---
 
 ## 📌 About Me
